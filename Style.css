@@ -1,0 +1,233 @@
+ /* Quita los márgenes por defecto del navegador y asegura que los tamaños se calculen con bordes incluidos */
+ * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        /* Configuración del fondo general de la página web, tipografía y alineación central */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ff4e00 0%, #e62200 50%, #c00000 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+        }
+        /* Contenedor del título y subtítulo en la parte superior */
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
+        }
+        /* Título principal de la página (nombre del negocio/sitio) */
+        h1 {
+            font-size: 3.8rem;
+            font-weight: 900;
+            letter-spacing: 2px;
+            color: #fff8e7;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+        /* Subtítulo o eslogan que aparece bajo el título */
+        .subtitle {
+            font-size: 1.8rem;
+            font-style: italic;
+            color: #ffeb3b;
+            font-weight: 600;
+        }
+
+      /* Contenedor en cuadrícula (Grid) para organizar las tarjetas de los productos */
+        .gallery-container {
+            width: 100%;
+            max-width: 1100px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        /* Tarjeta individual de cada producto o categoría con efecto traslúcido (Glassmorphism) */
+        .card {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+        }
+        /* Efecto al pasar el cursor sobre la tarjeta (se eleva ligeramente) */
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+        }
+        /* Imagen dentro de cada tarjeta de categoría/producto */
+        .card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 15px;
+            display: block;
+        }
+        /* Texto de la descripción o nombre debajo de la imagen de la tarjeta */
+        .card-caption {
+            margin-top: 12px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #ffffff;
+        }
+
+        footer {
+            margin-top: 50px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        /* Alinea el logo al lado o encima del texto del encabezado */
+        .logo-header{
+         display: flex;
+        align-items: center; /* Alinea verticalmente el logo con el texto */
+        gap: 15px;   /* Espacio entre el logo y el texto */
+        }
+        /* Controla el tamaño de la imagen del logotipo en el encabezado */
+        .logo-header img{
+         width: 90px;         /* Cambia este valor al tamaño deseado */
+        height: auto;   
+        }
+        /* Fondo oscuro translúcido que cubre la pantalla al abrir un menú emergente */
+        .modal {
+    display: none; 
+    position: fixed;
+    z-index: 100;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    backdrop-filter: blur(5px);
+} 
+/* Caja blanca flotante central del modal donde se muestran las opciones */
+.modal-content {
+    background: rgba(255, 255, 255, 0.95);
+    margin: 10% auto;
+    padding: 20px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 400px;
+    color: #333;
+    position: relative;
+}
+/* Botón (X) en la esquina superior derecha para cerrar la ventana modal */
+.cerrar-btn {
+    position: absolute;
+    right: 15px; top: 10px;
+    font-size: 24px;
+    cursor: pointer;
+    font-weight: bold;
+}
+/* Fila individual que contiene el nombre del producto, precio y botón */
+.item-producto {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #ddd;
+    
+}
+/* Botón de color verde para agregar cada ítem al pedido */
+.btn-agregar {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+/* Cuadro contenedor de la lista del resumen de compras del usuario */
+.carrito-container {
+    max-width: 400px;
+    margin: 20px auto;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    padding: 15px;
+    border-radius: 15px;
+    color: white;
+    border: 1px solid rgba(255,255,255,0.3);
+}
+.btn-whatsapp {
+    background-color: #25D366;
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;   
+}
+card-btn {
+    background-color: #28a745;  /* Color del botón (rojo) */
+    color: #ffffff;             /* Color del texto */
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;         /* Bordes redondeados */
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;            /* Cambia el puntero al pasar encima */
+    transition: all 0.3s ease;  /* Transición suave para efectos */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Efecto al pasar el cursor (Hover) */
+.card-btn:hover {
+    background-color: #25D366;  /* Rojo más oscuro */
+    transform: translateY(-2px); /* Eleva ligeramente el botón */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Efecto al presionar el botón (Active) */
+.card-btn:active {
+    transform: translateY(0);
+}
+/* Contenedor que sostiene la imagen del mapa dentro del modal */
+.imagen-consultas-container {
+    width: 100%;
+    margin-top: 15px;
+    padding: 0%;
+    overflow: hidden;
+}
+/* Estilos de la imagen de Google Maps para que se ajuste sin deformarse */
+.img-ubicacion {
+    width: 100%;
+    max-height: 500px;
+    height: auto;
+    display: block;
+    border-radius: 12%;
+    object-fit: contain;
+    border-radius: 12px;     
+    border: 1px solid rgba(255, 255, 255, 0.3); 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);  
+    display: block;
+}
+
+.alerta-oculta {
+    display: none;
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #e74c3c; /* Color rojo de advertencia */
+    color: #ffffff;
+    padding: 14px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    text-align: center;
+    transition: opacity 0.3s ease;
+}
+.alerta-oculta.mostrar {
+    display: block;
+}

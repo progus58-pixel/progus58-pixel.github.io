@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="style.css">
+     <script src="javascript.js"></script>
+    <title>Emparricos!</title>
+    <style>
+       
+       
+    </style>
+</head>
+<body>
+
+    <header class="logo-header">
+        <img src="img/logoofcempa.png" alt="Logo de Emparricos">
+        <h1>Emparricos</h1>
+        <p class="subtitle">!!Mmm Qué rico!!</p>
+    </header>
+
+    <main class="gallery-container">
+        <div class="card">
+            <img src="img/empandaslog.png" alt="Producto">
+            <p class="card-caption">Empamadas</p>
+            <button class="card-btn" onclick="abrirMenu('empanadas')">Pedir</button>
+        </div>
+        <div class="card">
+            <img src="img/bebidalogo.png" alt="Opcion 2">
+            <p class="card-caption">Bebidas Gnral</p>
+            <button class="card-btn" onclick="abrirMenu('bebidas')">Pedir</button>
+        </div>
+        <div class="card">
+            <img src="img/picalogo.png" alt="Opcion 3">
+            <p class="card-caption">Picadas</p>
+            <button class="card-btn" onclick="abrirMenu('picadas')">Pedir</button>
+        </div>
+        <div class="card ">
+            <img src="img/consullogo.png" alt="Consultas">
+            <p class="card-caption">Consultas aqui!!</p>
+            <button class="card-btn" onclick="abrirMenu('consultas')">Consultar</button>
+        </div>
+       <div>
+    <div>
+    </main>
+    <div id="modal-productos" class="modal">
+        <span class="cerrar-bin" onclick="cerrarMenu()">&times;</span>
+        <h2 id="modal-titulo">Productos</h2>
+        <div id="lista-productos" class="lista-productos"></div>
+    </div>
+    <div>
+</div>
+<div id="carrito-container" class="carrito-container">
+    <h3>Tu Pedido</h3>
+    <ul id="lista-carrito"></ul>
+    <p><strong>Total: ₲<span id="total-precio">0</span></strong></p>
+    <button class="btn-whatsapp" onclick="enviarWhatsApp()">Enviar Pedido a WhatsApp</button>
+</div>
+<div id="alerta-personalizada" class="alerta-oculta">
+    Tu carrito está vacío. Agrega algún producto primero.
+</div>
+    <footer>
+        <p>2026 Emparricos - ¡El mejor sabor!</p>
+    </footer>
+
+</body>
+</html>
